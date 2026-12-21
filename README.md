@@ -106,7 +106,7 @@ EchoMind/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/arya-manohar-16/EchoMind.git
+git clone [https://github.com/abhiramkonjeti-sudo/EchoMind.git](https://github.com/abhiramkonjeti-sudo/EchoMind.git)
 cd EchoMind
 pip install -r requirements.txt
 pip install -r backend/requirements-backend.txt   # only needed for the web app
@@ -155,4 +155,6 @@ Then open **http://localhost:8000**.
 
 ---
 
-
+<div align="center">
+Built by <a href="https://github.com/abhiramkonjeti-sudo">Abhiram Konjeti</a>
+</div>
